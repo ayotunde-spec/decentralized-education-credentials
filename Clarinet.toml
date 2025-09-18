@@ -1,33 +1,30 @@
 [project]
-name = "decentralized-education-credentials"
-authors = ["ayotunde-spec"]
-description = "A global education credential verification system"
+name = 'decentralized-education-credentials'
+description = 'A global education credential verification system'
+authors = ['ayotunde-spec']
 telemetry = false
-cache_dir = ".clarinet/cache"
-requirements = []
-
-[contracts.credential-vault]
-path = "contracts/credential-vault.clar"
-clarity_version = 2
-epoch = 2.1
-
-[contracts.skill-network]
-path = "contracts/skill-network.clar" 
-clarity_version = 2
-epoch = 2.1
+cache_dir = '.clarinet/cache'
 
 [[project.requirements]]
-contract_id = "SP000000000000000000002Q6VF78.pox-4"
+contract_id = 'SP000000000000000000002Q6VF78.pox-4'
+[contracts.credential-vault]
+path = 'contracts/credential-vault.clar'
+clarity_version = 3
+epoch = 'latest'
 
-[repl]
-costs_version = 2
-parser_version = 2
-
+[contracts.skill-network]
+path = 'contracts/skill-network.clar'
+clarity_version = 3
+epoch = 'latest'
 [repl.analysis]
-passes = ["check_checker"]
+passes = ['check_checker']
 
 [repl.analysis.check_checker]
 strict = false
 trusted_sender = false
 trusted_caller = false
 callee_filter = false
+
+[repl.remote_data]
+enabled = false
+api_url = 'https://api.hiro.so'
