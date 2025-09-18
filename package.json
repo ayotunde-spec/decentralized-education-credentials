@@ -1,0 +1,26 @@
+{
+  "name": "decentralized-education-credentials",
+  "version": "1.0.0",
+  "description": "A global education credential verification system that allows learners to own and control their academic achievements across institutions",
+  "main": "index.js",
+  "scripts": {
+    "test": "clarinet test",
+    "check": "clarinet check",
+    "dev": "clarinet console"
+  },
+  "keywords": [
+    "education",
+    "credentials",
+    "blockchain",
+    "clarity",
+    "stacks",
+    "verification",
+    "learning",
+    "certificates"
+  ],
+  "author": "ayotunde-spec",
+  "license": "MIT",
+  "devDependencies": {
+    "@stacks/cli": "^21.2.0"
+  }
+}
